@@ -1,5 +1,5 @@
 <!-- OVERVIEW_START -->
-> **4x AI-ADS1115 - IoTextra Analog**
+> **4 Analog Inputs (ADS1115) - IoTextra Analog**
 >
 > 4-channel differential analog input module · 16-bit ADC (ADS1115) · up to 860 SPS · I²C only
 >
@@ -14,7 +14,7 @@
 > HOST and Qwiic connectors · 47×56 mm · 5 VDC supply · compatible with IoTsmart and IoTbase · Open Hardware
 <!-- OVERVIEW_END -->
 
-![software](5-logo.svg)
+![software](6-logo.svg)
 
 ## SKU
 
