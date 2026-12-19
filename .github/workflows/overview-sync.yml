@@ -280,6 +280,7 @@ jobs:
                   BADGE_CDN_MAP = {
                       '3-logo.svg': 'https://cdn.shopify.com/s/files/1/0860/7481/8846/files/3-logo.svg?v=1787594973',
                       '5-logo.svg': 'https://cdn.shopify.com/s/files/1/0860/7481/8846/files/5-logo.svg?v=1787561494',
+                      '6-logo.svg': 'https://cdn.shopify.com/s/files/1/0860/7481/8846/files/6-logo.svg?v=1797701821',
                   }
                   cdn_url = BADGE_CDN_MAP.get(logo_file)
 
