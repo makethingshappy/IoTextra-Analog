@@ -22,7 +22,50 @@
 > Hardware license: <a href="https://github.com/makethingshappy/iotextra-analog/blob/main/LICENSE_HARDWARE.md">CC BY-SA 4.0</a>
 <!-- OVERVIEW_END -->
 
-![software](6-logo.svg)
+<!-- docs-sync:badges -->
+[![Node-RED](https://img.shields.io/badge/Node--RED-8f0000)](#software) [![MQTT](https://img.shields.io/badge/MQTT-0c447c)](#software) [![Blynk](https://img.shields.io/badge/Blynk-007a4a)](#software) [![Tasmota](https://img.shields.io/badge/Tasmota-d4680a)](#software) [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-0d7ab5)](#software)
+
+<!-- PRODUCT_START -->
+## Buy IoTextra Analog
+
+[IoTextra Analog at makethingshappy.io](https://makethingshappy.io/products/iotextra-analog)
+<!-- PRODUCT_END -->
+
+<!-- SYNERGY_START -->
+## Hardware Synergy
+
+🔌 **Standalone:** Analog readings are available via the I²C bus, through the HOST connector or the Qwiic connectors. The ADC ALERT/RDY signals are routed to the HOST connector.
+
+🧠 **Smart:** An IoTsmart module is inserted vertically into the HOST connector. Analog data and the 5V module supply are provided through HOST, powered from the IoTsmart module.
+
+🏗 **Mezzanine:** The module is installed into an IoTbase carrier board. Analog data and the 5V module supply are provided through HOST.
+<!-- SYNERGY_END -->
+
+<!-- SOFTWARE_START -->
+## Software
+
+![Node-RED](https://img.shields.io/badge/Node--RED-8f0000)
+- [IoTextra Analog Node-RED example flow](https://github.com/makethingshappy/IoTflow/blob/main/Node-RED%20Examples/analog_board_flow.json)
+
+![MQTT](https://img.shields.io/badge/MQTT-0c447c)
+- [IoTextra Analog MQTT example (Node-RED flow)](https://github.com/makethingshappy/IoTflow/blob/main/Node-RED%20Examples/analog_board_flow.json)
+
+![Blynk](https://img.shields.io/badge/Blynk-007a4a)
+- [IoTextra Analog Node-RED + Blynk example flow](https://github.com/makethingshappy/IoTflow/blob/main/Node-RED%20Examples/analog_board_flow_with_blynk.json)
+
+![Tasmota](https://img.shields.io/badge/Tasmota-d4680a)
+- [IoTextra Analog Tasmota template for IoTsmart ESP32-S3](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTsmart_ESP32-S3.md#iotextra-analog)
+- [IoTextra Analog Tasmota template for IoTsmart XIAO + XIAO ESP32-S3](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTsmart_XIAO_XIAO-ESP32-S3.md#iotextra-analog)
+- [IoTextra Analog Tasmota template for IoTbase NANO + Waveshare ESP32-S3-NANO](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTbase_Nano.md#iotextra-analog)
+- [IoTextra Analog Tasmota template for IoTbase Feather + Adafruit ESP32-C6 Feather](https://github.com/makethingshappy/IoThome/blob/main/Tasmota_Templates/IoTbase_Feather.md#iotextra-analog)
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-0d7ab5)
+- [IoTextra Analog ESPHome config for IoTsmart ESP32-S3](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTsmart_ESP32-S3/iotextra-analog-v3-12-iotsmart-esp32s3-v2-01-i2c.yaml)
+- [IoTextra Analog ESPHome config for IoTsmart XIAO + XIAO ESP32-S3](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTsmart_XIAO_XIAO-ESP32-S3/iotextra-analog-v3-12-iotsmart-xiao-v2-01-xiao-esp32s3-i2c.yaml)
+- [IoTextra Analog ESPHome config for IoTbase PICO + Raspberry Pi Pico W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-W/iotextra-analog-v3-12-iotbase-pico-v3-05-pico-w-i2c.yaml)
+- [IoTextra Analog ESPHome config for IoTbase PICO + Raspberry Pi Pico 2 W](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_PICO_Raspberry-Pi-Pico-2-W/iotextra-analog-v3-12-iotbase-pico-v3-06-pico2-w-i2c.yaml)
+- [IoTextra Analog ESPHome config for IoTbase NANO + Waveshare ESP32-S3-NANO](https://github.com/makethingshappy/MTH-for-ESPHome/blob/main/Configs/IoTbase_NANO_Waveshare-ESP32-S3-NANO/iotextra-analog-v3-12-iotbase-nano-v3-06-ws-esp32s3-nano-i2c.yaml)
+<!-- SOFTWARE_END -->
 
 ## SKU
 
