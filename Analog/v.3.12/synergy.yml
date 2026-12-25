@@ -1,0 +1,31 @@
+# Hardware Synergy: IoTextra Analog, Rev. 3-12
+# Written by hand. docs-sync shows it on the product card and in the README.
+#
+# mounting: for each target, EVERY SKU of this revision must be listed in
+#   exactly one of the two lists:
+#     direct          : installs directly, no remark on the card
+#     spacer_or_cable : card shows "Exception: SKU ... can be installed only
+#                       with a spacer (Height Extender) or via a cable connection."
+#   A SKU on sale that is missing from a list, or listed twice, stops the run
+#   with an error; nothing is guessed.
+
+modes:
+  standalone: >-
+    Analog readings are available via the I²C bus, through the HOST connector or
+    the Qwiic connectors. The ADC ALERT/RDY signals are routed to the HOST
+    connector.
+  smart: >-
+    An IoTsmart module is inserted vertically into the HOST connector. Analog
+    data and the 5V module supply are provided through HOST, powered from the
+    IoTsmart module.
+  mezzanine: >-
+    The module is installed into an IoTbase carrier board. Analog data and the
+    5V module supply are provided through HOST.
+
+mounting:
+  iotsmart_v_host:          # Smart mode: IoTsmart with V-HOST connector
+    direct: ['040401312922', '040401312022', '040401312912', '040401312012']
+    spacer_or_cable: []
+  iotbase:                  # Mezzanine mode: IoTbase carrier board
+    direct: ['040401312922', '040401312022', '040401312912', '040401312012']
+    spacer_or_cable: []
