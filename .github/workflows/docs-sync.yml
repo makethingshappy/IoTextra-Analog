@@ -425,9 +425,12 @@ jobs:
                   return []
               out = []
               for col, cell in zip(header[1:], row[1:]):
-                  urls = re.findall(r'\]\((https?://[^)\s]+)\)', cell)
-                  if urls:
-                      out.append((col, urls[-1]))
+                  links = re.findall(r'\[!\[([^\]]*)\]\([^)]*\)\]\((https?://[^)\s]+)\)', cell)
+                  if len(links) > 1:   # one button per carrier version, e.g. 3.05 and 3.06
+                      base, sep, som = col.partition(' + ')
+                      out += [(f'{base} v.{label}{sep}{som}', url) for label, url in links]
+                  elif links:
+                      out.append((col, links[0][1]))
               return out
 
           nodered = dict(table_row('NODERED'))
